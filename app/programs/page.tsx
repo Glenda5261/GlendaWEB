@@ -4,7 +4,7 @@ export default function ProgramsPage() {
   return (
     <div className="px-6 py-32 text-white text-center">
       <span className="inline-block text-sm font-medium tracking-widest uppercase text-red-400 border border-red-700/50 rounded-full px-4 py-1">
-        Glenda Programs
+        Glenda Programs sssssss
       </span>
       <h1 className="text-7xl font-bold pt-8">
         Coming <span className="text-red-700">Soon</span>
