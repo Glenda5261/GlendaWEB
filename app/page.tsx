@@ -147,7 +147,7 @@ export default function Home() {
         <div className="flex flex-col justify-center">
           <div className="border-t-2 border-white/20 py-8">
             <p className="font-bold text-2xl text-red-400 pb-2">
-              Get Support
+              ‣ Get Support
             </p>
             <p className="text-slate-300">
               Feel free to ask questions and get help from the community.
@@ -155,7 +155,7 @@ export default function Home() {
           </div>
           <div className="border-t-2 border-white/20 py-8">
              <p className="font-bold text-2xl text-red-400 pb-2">
-              Stay Updated
+              ‣ Stay Updated
             </p>
             <p className="text-slate-300">
               Be the first to hear about new versions.
@@ -163,7 +163,7 @@ export default function Home() {
           </div>
           <div className="border-t-2 border-white/20 py-8">
             <p className="font-bold text-2xl text-red-400 pb-2">
-              Contribute
+              ‣ Contribute
             </p>
             <p className="text-slate-300">
               Suggest programs, report bugs, and help shape Glenda.
