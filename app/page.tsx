@@ -1,20 +1,29 @@
 import Link from "next/link";
 
+const formatsnum = (num: number) => new Intl.NumberFormat("en-US", { notation: "compact", maximumFractionDigits: 2 }).format(num);
+
+
 const pillars = [
   {
-    title: "Open & Transparent",
+    title: "Program A",
     description:
-      "Every tweak in the playbook is readable YAML. Nothing hidden, nothing obfuscated — audit each change before it ever touches your system.",
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    version: "v1.0.0",
+    loadcount: 1190000, //test
   },
   {
-    title: "Safe & Clean",
+    title: "Program B",
     description:
-      "Applied through AME Wizard, the trusted framework used by AtlasOS and ReviOS. No scripts from strangers, no mystery executables.",
+      "lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    version: "v1.0.0",
+    loadcount: 100000,
   },
   {
-    title: "Privacy-First",
+    title: "Program C",
     description:
-      "Telemetry, ads, and data collection are off by default — not buried under toggles. Your machine reports to you, not to Microsoft.",
+      "lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    version: "v1.0.0",
+    loadcount: 0,
   },
 ];
 
@@ -63,7 +72,7 @@ export default function Home() {
     <div className="px-6 py-16 text-white">
       {/* Hero */}
       <section className="text-center">
-        <h1 className="text-9xl font-bold">
+        <h1 className="text-8xl sm:text-9xl font-bold ">
           Glenda
         </h1>
         <div className="flex gap-3 justify-center pt-6 text-sm font-medium tracking-widest uppercase">
@@ -74,15 +83,15 @@ export default function Home() {
             Free & Open Source
           </span>
         </div>
-        <p className="text-2xl text-slate-300 max-w-2xl mx-auto font-light pt-10 leading-relaxed">
-          Say goodbye to bloat, hello to a smooth Windows.
+        <p className="text-xl sm:text-2xl text-slate-300 max-w-2xl mx-auto font-light pt-10 leading-relaxed">
+          Discover Windows optimizer programs through our open-source platform built for the community.
         </p>
         <div className="flex gap-4 justify-center pt-10">
           <Link
             href="/playbook"
             className="bg-red-700 hover:bg-red-600 transition-colors font-semibold px-8 py-3 rounded-lg"
           >
-            Get the Playbook
+            Discover programs
           </Link>
           <Link
             href="https://github.com/Sapphxre5261/GlendaOS"
@@ -96,13 +105,23 @@ export default function Home() {
       </section>
 
       {/* Pillars */}
-      <section className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto pt-24">
+      <section className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto pt-20">
         {pillars.map((p) => (
           <div
             key={p.title}
             className="bg-black/40 backdrop-blur-md border border-slate-800/60 rounded-xl p-6 hover:border-red-800/60 transition-colors"
           >
-            <h3 className="text-xl font-bold text-red-400">{p.title}</h3>
+            <h3 className="flex items-center justify-between text-xl font-bold text-red-400">{p.title}
+              <span className="inline-flex items-center text-xs font-bold text-slate-400">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" strokeWidth="3" stroke="currentColor" className="w-4 h-4 mr-2">
+                      <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
+                </svg>
+                {formatsnum(p.loadcount)}
+              </span>
+            </h3>
+            <span className="text-xs font-bold text-slate-400">
+              {p.version}
+            </span>
             <p className="text-sm text-slate-400 pt-3 leading-relaxed">
               {p.description}
             </p>
@@ -110,49 +129,46 @@ export default function Home() {
         ))}
       </section>
 
-      {/* What Glenda Does */}
-      <section className="max-w-6xl mx-auto pt-24">
-        <h2 className="text-4xl font-bold text-center">What Glenda Does</h2>
-        <div className="grid md:grid-cols-2 gap-6 pt-12">
-          {whatItDoes.map((w) => (
-            <div
-              key={w.name}
-              className="bg-black/40 backdrop-blur-md border border-slate-800/60 rounded-xl p-8 hover:border-red-800/60 transition-colors"
-            >
-              <span className="text-xs font-medium tracking-widest uppercase text-slate-400">
-                {w.tag}
-              </span>
-              <h3 className="text-2xl font-bold pt-2">{w.name}</h3>
-              <p className="text-sm text-slate-400 pt-3 leading-relaxed">
-                {w.description}
-              </p>
-              <Link
-                href={w.href}
-                className="inline-block text-red-400 hover:text-red-300 transition-colors text-sm font-semibold pt-4"
-              >
-                {w.link} →
-              </Link>
-            </div>
-          ))}
+      <section className="grid grid-cols-1 md:grid-cols-2 gap-14 max-w-6xl mx-auto py-24">
+        <div className="">
+          <h2 className="text-4xl lg:text-5xl font-bold leading-[1.2] py-6">Meet our Discord community</h2>
+          <p className="text-slate-200 text-xl pb-6">
+            Get help, share your feedback, and stay updated on the latest releases with developers
+          </p>
+          <a 
+            href="https://discord.gg/24teYVRrcC" 
+            target="_blank" 
+            rel="noopener noreferrer"
+            className="bg-red-700 hover:bg-red-600 transition-colors font-semibold px-8 py-3 rounded-lg mt-4 inline-block"
+          >
+            Join our Discord
+          </a>
         </div>
-      </section>
-
-      {/* How it works */}
-      <section className="max-w-6xl mx-auto pt-24 pb-8">
-        <h2 className="text-4xl font-bold text-center">Up and running in 3 steps</h2>
-        <div className="grid md:grid-cols-3 gap-6 pt-12">
-          {steps.map((s) => (
-            <div
-              key={s.step}
-              className="bg-black/40 backdrop-blur-md border border-slate-800/60 rounded-xl p-8"
-            >
-              <div className="text-5xl font-bold text-red-700/70">{s.step}</div>
-              <h3 className="text-lg font-bold pt-4">{s.title}</h3>
-              <p className="text-sm text-slate-400 pt-2 leading-relaxed">
-                {s.description}
-              </p>
-            </div>
-          ))}
+        <div className="flex flex-col justify-center">
+          <div className="border-t-2 border-white/20 py-8">
+            <p className="font-bold text-2xl text-red-400 pb-2">
+              Get Support
+            </p>
+            <p className="text-slate-300">
+              Feel free to ask questions and get help from the community.
+            </p>
+          </div>
+          <div className="border-t-2 border-white/20 py-8">
+             <p className="font-bold text-2xl text-red-400 pb-2">
+              Stay Updated
+            </p>
+            <p className="text-slate-300">
+              Be the first to hear about new versions.
+            </p>
+          </div>
+          <div className="border-t-2 border-white/20 py-8">
+            <p className="font-bold text-2xl text-red-400 pb-2">
+              Contribute
+            </p>
+            <p className="text-slate-300">
+              Suggest programs, report bugs, and help shape Glenda.
+            </p>
+          </div>
         </div>
       </section>
     </div>
