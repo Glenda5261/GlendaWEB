@@ -27,6 +27,8 @@ const pillars = [
   },
 ];
 
+import { programdata } from "./programs/programdata";
+
 const whatItDoes = [
   {
     name: "GlendaOS Playbook",
@@ -106,17 +108,17 @@ export default function Home() {
 
       {/* Pillars */}
       <section className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto pt-20">
-        {pillars.map((p) => (
+        {programdata.map((p) => (
           <div
-            key={p.title}
+            key={p.name}
             className="bg-black/40 backdrop-blur-md border border-slate-800/60 rounded-xl p-6 hover:border-red-800/60 transition-colors"
           >
-            <h3 className="flex items-center justify-between text-xl font-bold text-red-400">{p.title}
+            <h3 className="flex items-center justify-between text-xl font-bold text-red-400">{p.name}
               <span className="inline-flex items-center text-xs font-bold text-slate-400">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" strokeWidth="3" stroke="currentColor" className="w-4 h-4 mr-2">
                       <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
                 </svg>
-                {formatsnum(p.loadcount)}
+                {formatsnum(p.downloadcount)}
               </span>
             </h3>
             <span className="text-xs font-bold text-slate-400">
