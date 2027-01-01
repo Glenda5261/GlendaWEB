@@ -1,13 +1,13 @@
-import programA from "./img.png";
+
 export const programdata = [
     {
         name: "Program A",
-        description: "Description for Program A",
+        description: "Description for Program A Description for Program A Description for Program A Description for Program A Description for Program A Description for Program A Description for Program A",
         version: "v1.0.0",
         downloadcount: 1190000,
         updated: "2024-06-01",
         link: "https://example.com/program-a",
-        image: programA.src
+        image: "/programslogo/img1.png"
     },
     {
         name: "Program B",
@@ -16,7 +16,7 @@ export const programdata = [
         downloadcount: 200000,
         updated: "2024-06-01",
         link: "https://example.com/program-b",
-        image:""
+        image:"/programslogo/img1.png"
     },
     {
         name: "Program C",
@@ -25,7 +25,7 @@ export const programdata = [
         downloadcount: 100,
         updated: "2024-06-01",
         link: "https://example.com/program-c",
-        image:""
+        image:"/programslogo/img1.png"
     }
 
 ]
