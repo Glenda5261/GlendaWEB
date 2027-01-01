@@ -85,17 +85,17 @@ export default function ProgramsPage() {
               <img
                   src={p.image}
                   alt={p.name}
-                  className="size-16 md:size-24 shrink-0 rounded-xl object-cover"
+                  className="size-20 md:size-24 shrink-0 rounded-xl object-cover"
                 />
-              <div className="flex-1 min-w-0">
-                <h3 className="flex items-center justify-content text-xl font-bold text-red-400">{p.name}
-                  <span className="text-xs font-bold text-slate-400">{p.version}</span>
+              <div className="flex-1 min-w-0 pr-10">
+                <h3 className="flex items-baseline justify-content text-md md:text-xl font-bold text-red-400">{p.name}
+                  <span className="pl-3 text-xs text-slate-400 font-bold ">{p.version}</span>
                 </h3>
-                <p className="flex items-center text-sm text-slate-400 pt-1 leading-relaxed">{p.description}</p>
+                <p className="flex items-center text-left text-xs md:text-sm  pt-1 leading-relaxed">{p.description}</p>
               </div>
               <div className="">
                 
-                <span className="inline-flex items-center">
+                <span className="inline-flex items-center text-sm text-slate-400">
                   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" strokeWidth="3" stroke="currentColor" className="w-4 h-4 mr-2">
                       <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 002 2h12a2 2 0 002-2v-2" />
                   </svg>
